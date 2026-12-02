@@ -18,6 +18,9 @@ langchain-huggingface
 transformers
 huggingface-hub
 
+# Ollama (Local Models)
+langchain-ollama
+
 # Environment Variable Management
 python-dotenv
 
